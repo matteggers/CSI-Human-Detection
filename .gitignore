@@ -1,0 +1,31 @@
+# Datasets and experiment outputs
+data/
+runs/
+*.zip
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Temporary and backup files
+*.log
+*.tmp
+*.before_inventory_fix.py
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store

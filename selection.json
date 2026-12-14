@@ -1,0 +1,8 @@
+{
+  "selected_run": "/home/matt/school/intro_ai/csi_resnet_project/runs/base",
+  "split_id": "bcbdd40c5f15894b",
+  "method": "rank by validation recording accuracy, then macro F1, then true-class log probability; no test use",
+  "candidates": [
+    "/home/matt/school/intro_ai/csi_resnet_project/runs/base"
+  ]
+}
